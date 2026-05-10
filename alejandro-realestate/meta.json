@@ -1,0 +1,73 @@
+{
+  "name": "alejandro_realestate",
+  "template": "real_estate",
+  "built_at": "2026-05-10T15:06:14",
+  "brand": {
+    "name": "Alejandro Dingler",
+    "tagline": "Bienes ra\u00edces premium en San Pedro y Valle Oriente.",
+    "primary_color": "#1c1917",
+    "accent_color": "#a16207",
+    "secondary_color": "#0f766e",
+    "bg_color": "#fafaf9",
+    "bg_soft_color": "#f5f5f4"
+  },
+  "meta": {
+    "title": "Alejandro Dingler \u00b7 Bienes ra\u00edces premium",
+    "description": "Villa contempor\u00e1nea de 4 rec\u00e1maras en San Pedro Garza Garc\u00eda. 275 m\u00b2, jard\u00edn privado, smart home.",
+    "default_theme": "light",
+    "lang": "es"
+  },
+  "improvements": [
+    {
+      "at": "2026-05-10T15:06:14",
+      "applied": [
+        "social proof / testimonials",
+        "FAQ section"
+      ],
+      "competitors_seen": [],
+      "review": {
+        "issues": [],
+        "notes": [],
+        "section_count": 5,
+        "palette_size": 13,
+        "font_count": 0
+      },
+      "our_sections_before": [
+        "hero",
+        "cta",
+        "footer",
+        "gallery",
+        "contact",
+        "menu",
+        "map",
+        "amenities",
+        "agent"
+      ]
+    },
+    {
+      "at": "2026-05-10T15:06:14",
+      "applied": [],
+      "competitors_seen": [],
+      "review": {
+        "issues": [],
+        "notes": [],
+        "section_count": 7,
+        "palette_size": 13,
+        "font_count": 0
+      },
+      "our_sections_before": [
+        "hero",
+        "testimonials",
+        "faq",
+        "cta",
+        "footer",
+        "gallery",
+        "contact",
+        "menu",
+        "map",
+        "amenities",
+        "agent"
+      ]
+    }
+  ]
+}

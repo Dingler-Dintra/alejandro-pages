@@ -1,0 +1,69 @@
+{
+  "name": "kaluna",
+  "template": "food_brand",
+  "built_at": "2026-05-10T15:06:14",
+  "brand": {
+    "name": "Kaluna",
+    "handle": "kaluna_mx",
+    "tagline": "Tamales saludables, hechos con cari\u00f1o en Monterrey.",
+    "primary_color": "#0f1f15",
+    "accent_color": "#16a34a",
+    "secondary_color": "#dc2626"
+  },
+  "meta": {
+    "title": "Kaluna \u2014 Tamales saludables congelados",
+    "description": "Tamales mexicanos saludables, sin conservadores, listos en 7 minutos. Env\u00edo refrigerado en Monterrey.",
+    "default_theme": "light",
+    "lang": "es"
+  },
+  "improvements": [
+    {
+      "at": "2026-05-10T15:06:14",
+      "applied": [
+        "social proof / testimonials",
+        "FAQ section",
+        "newsletter capture"
+      ],
+      "competitors_seen": [],
+      "review": {
+        "issues": [],
+        "notes": [],
+        "section_count": 5,
+        "palette_size": 12,
+        "font_count": 0
+      },
+      "our_sections_before": [
+        "hero",
+        "cta",
+        "footer",
+        "team",
+        "menu",
+        "instagram",
+        "story"
+      ]
+    },
+    {
+      "at": "2026-05-10T15:06:14",
+      "applied": [],
+      "competitors_seen": [],
+      "review": {
+        "issues": [],
+        "notes": [],
+        "section_count": 8,
+        "palette_size": 12,
+        "font_count": 0
+      },
+      "our_sections_before": [
+        "hero",
+        "testimonials",
+        "faq",
+        "cta",
+        "footer",
+        "team",
+        "menu",
+        "instagram",
+        "story"
+      ]
+    }
+  ]
+}

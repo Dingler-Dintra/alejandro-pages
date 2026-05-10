@@ -1,0 +1,70 @@
+{
+  "name": "investing_course",
+  "template": "course",
+  "built_at": "2026-05-10T15:06:14",
+  "brand": {
+    "name": "Mercado Maestro",
+    "tagline": "Aprende a invertir en 6 semanas con quienes lo viven todos los d\u00edas.",
+    "primary_color": "#0a0a0f",
+    "accent_color": "#6366f1",
+    "secondary_color": "#22d3ee"
+  },
+  "meta": {
+    "title": "Mercado Maestro \u2014 Curso de inversi\u00f3n en 6 semanas",
+    "description": "Cohort en vivo para aprender a invertir en acciones, bonos y opciones. Sin promesas vac\u00edas, sin trucos. Ense\u00f1amos a pensar.",
+    "default_theme": "dark",
+    "lang": "es"
+  },
+  "improvements": [
+    {
+      "at": "2026-05-10T15:06:14",
+      "applied": [],
+      "competitors_seen": [],
+      "review": {
+        "issues": [],
+        "notes": [],
+        "section_count": 7,
+        "palette_size": 14,
+        "font_count": 0
+      },
+      "our_sections_before": [
+        "hero",
+        "features",
+        "pricing",
+        "testimonials",
+        "faq",
+        "cta",
+        "footer",
+        "menu",
+        "curriculum",
+        "instructor",
+        "timeline"
+      ]
+    },
+    {
+      "at": "2026-05-10T15:06:14",
+      "applied": [],
+      "competitors_seen": [],
+      "review": {
+        "issues": [],
+        "notes": [],
+        "section_count": 7,
+        "palette_size": 14,
+        "font_count": 0
+      },
+      "our_sections_before": [
+        "hero",
+        "features",
+        "pricing",
+        "testimonials",
+        "faq",
+        "cta",
+        "footer",
+        "menu",
+        "curriculum",
+        "instructor",
+        "timeline"
+      ]
+    }
+  ]
+}
